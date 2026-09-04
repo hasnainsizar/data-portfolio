@@ -1,277 +1,830 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Hasnain Sizar, data analyst</title>
-<meta name="description" content="Data analyst working on demand forecasting, causal inference, and production data pipelines. Selected projects, experience, and skills.">
-<meta name="theme-color" content="#0b1020">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1020'/%3E%3Ctext x='16' y='23' font-family='Public Sans, Helvetica, Arial, sans-serif' font-size='21' font-weight='700' fill='%235b8cff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio of Hasnain Sizar, a UC Irvine Data Science graduate who builds end-to-end analytics pipelines, machine learning and statistical systems, and revenue analytics tools in Python and SQL.">
+  <meta name="theme-color" content="#0a0a0a">
+  <title>Hasnain Sizar | Data Scientist</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0a'/%3E%3Ctext x='16' y='23' font-family='Syne, Helvetica, Arial, sans-serif' font-size='20' font-weight='700' fill='%23f5f5f5' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
-<a class="skip-link" href="#main">Skip to content</a>
-<div class="spotlight" aria-hidden="true"></div>
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header id="header">
+    <a class="logo" href="#home" aria-label="Back to top">
+      <div class="logo-icon-wrap"><i class="fa-solid fa-chart-line"></i></div>
+      <span class="grad-text">HASNAIN.</span>
+    </a>
 
-<div class="page">
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
 
-  <header class="masthead">
-    <div class="masthead-top">
-      <h1>Hasnain Sizar</h1>
-      <p class="role">Data Science</p>
-      <p class="tagline">I ship forecasts, pipelines, and analyses that hold up under questioning.</p>
-
-      <nav class="nav" aria-label="Section navigation">
-        <ul>
-          <li><a href="#about" class="is-active"><span class="nav-line"></span><span class="nav-text">About</span></a></li>
-          <li><a href="#projects"><span class="nav-line"></span><span class="nav-text">Projects</span></a></li>
-          <li><a href="#experience"><span class="nav-line"></span><span class="nav-text">Experience</span></a></li>
-          <li><a href="#skills"><span class="nav-line"></span><span class="nav-text">Skills</span></a></li>
-          <li><a href="#education"><span class="nav-line"></span><span class="nav-text">Education</span></a></li>
-        </ul>
-      </nav>
+    <div class="nav-cta">
+      <a href="#contact" class="btn-primary">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode">
+        <span class="theme-icon">☼</span>
+      </button>
+      <div class="hamburger" id="hamburger" role="button" aria-label="Open menu" tabindex="0">
+        <span></span><span></span><span></span>
+      </div>
     </div>
-
-    <ul class="social">
-      <li>
-        <a href="mailto:hasnainsizar@outlook.com" aria-label="Email Hasnain Sizar">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
-            <path fill="currentColor" d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-          </svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://github.com/hasnainsizar" aria-label="Hasnain Sizar on GitHub">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
-            <path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/>
-          </svg>
-        </a>
-      </li>
-      <li>
-        <a href="https://linkedin.com/in/hsizar" aria-label="Hasnain Sizar on LinkedIn">
-          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
-            <path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/>
-          </svg>
-        </a>
-      </li>
-    </ul>
   </header>
 
-  <main id="main">
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
 
-    <section id="about" class="section" aria-labelledby="about-h">
-      <h2 id="about-h">About</h2>
-      <p>I'm a data analyst at Choice Hotels, where I build demand forecasts and revenue
-        analytics for 80 properties. Before that I built claims-volume forecasting and ETL
-        pipelines at Prime Therapeutics and worked on real-time fraud detection at Bank of
-        America.</p>
-      <p>The through line in my work is rigor you can check: causal estimates validated with
-        placebo tests, forecasts scored on MAPE against the model they replaced, and detection
-        systems that grade their own precision and recall. If a number cannot survive
-        questioning, I do not ship it.</p>
-      <p>I'm looking for data scientist, data engineer, and analyst roles on teams that hold
-        their analyses to that standard.</p>
-      <p class="resume">
-        <a class="resume-link" href="website-images/Hasnain_Sizar_Resume.pdf" target="_blank" rel="noopener">
-          View full resume<span class="arrow" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="14" height="14" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
-          </span>
-        </a>
-      </p>
-    </section>
+  <!-- ══════════════ HERO ══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-grid">
+      <!-- Left -->
+      <div class="hero-content">
+        <div class="hero-label"><i class="fa-solid fa-star"></i> Data Science Graduate</div>
+        <h1>Hi, I'm <span class="name">HASNAIN SIZAR</span></h1>
+        <div class="hero-role"><span class="typing" id="typingText">Building end-to-end data systems</span></div>
+        <p class="hero-desc">UC Irvine Data Science graduate building analytics tools end to end in Python and SQL,
+          from API ingestion and relational storage to detection rules validated against labeled ground truth.
+          Every project ships with tests, documentation, and CI.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-primary"><i class="fa-solid fa-rocket"></i> Explore Projects</a>
+          <a href="website-images/Hasnain_Sizar_Resume.pdf" download class="btn-outline">
+            <i class="fa-solid fa-download"></i>
+            Download Resume
+          </a>
+        </div>
+        <div class="hero-socials">
+          <span>Connect</span>
+          <a href="https://github.com/hasnainsizar" target="_blank" rel="noopener" class="social-link"
+            aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com/in/hsizar" target="_blank" rel="noopener" class="social-link"
+            aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="mailto:hasnainsizar@outlook.com" class="social-link" aria-label="Email"><i
+              class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
 
-    <section id="projects" class="section" aria-labelledby="projects-h">
-      <h2 id="projects-h">Selected projects</h2>
+      <!-- Right -->
+      <div class="hero-visual">
+        <div class="hero-img-wrap">
+          <img src="website-images/hero-portrait.jpg" alt="Illustrated portrait of Hasnain Sizar" width="572"
+            height="715" />
+        </div>
+      </div>
+    </div>
+  </section>
 
-      <div class="entries">
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section class="about" id="about">
 
-        <article class="entry entry--lead">
-          <h3>Does firing the manager work?</h3>
-          <p>A causal study of mid-season managerial changes across the top 20 European
-            leagues over six seasons (2019/20 to 2024/25). Combined propensity score
-            matching with difference-in-differences over a 68,404-match panel covering
-            2,053 firings.</p>
+    <div class="about-grid">
 
-          <p class="finding"><b>Finding:</b> firing causes a +0.292 xGD gain per match
-            over the following 12 matchweeks (95% CI [0.192, 0.392], p&nbsp;&lt;&nbsp;0.001).</p>
+      <!-- Left -->
+      <div class="about-left reveal reveal-left">
 
-          <figure class="figure">
-            <div class="plot" aria-hidden="true">
-              <span class="plot-value">+0.292</span>
-              <span class="plot-interval"></span>
-              <span class="plot-point"></span>
-              <span class="plot-axis"><span>0</span><span>+0.5</span></span>
+        <div class="img-card card">
+          <img src="website-images/about-portrait.jpg" alt="Illustrated portrait of Hasnain Sizar" width="572"
+            height="762" loading="lazy" />
+        </div>
+
+        <div class="about-info-card card">
+
+          <div class="role-line">
+            <div class="role-icon">
+              <i class="fa-solid fa-chart-line"></i>
             </div>
-            <figcaption>Coefficient plot of the estimated effect of mid-season managerial
-              changes on xGD per match, with 95 percent confidence intervals.</figcaption>
-          </figure>
 
-          <p>Built the full pipeline: API-Football and Transfermarkt scraping via
-            Selenium into a 6-table SQLite store. Validated with covariate balance
-            checks, event-study pre-trends, and placebo tests.</p>
+            <div class="role-text">
+              <h3>Data Scientist</h3>
+              <p>
+                Analytics pipelines, machine learning and statistical systems, revenue analytics tools.
+              </p>
+            </div>
+          </div>
 
-          <ul class="pills">
-            <li>Python</li><li>Scikit-learn</li><li>Statsmodels</li><li>Pandas</li><li>SQLite</li><li>Selenium</li>
-          </ul>
-          <a class="repo" href="https://github.com/hasnainsizar" aria-label="Causal study repository on GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
-          </a>
-        </article>
+          <div class="divider"></div>
 
-        <article class="entry">
-          <h3>SnowWatch</h3>
-          <p>A daily data pipeline that collects from three public APIs (Hacker News via
-            Algolia, Stack Exchange, Adzuna) into SQLite and applies rule-based,
-            direction-aware scoring to classify posts as competitive-displacement
-            signals. Includes false-positive controls (skills-list dampener,
-            staffing-firm flags, stub containment) and honest empty-state handling.</p>
+          <div class="location-line">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Chino, CA</span>
+            <span style="color:var(--text-muted)">·</span>
+            <span class="available-dot">Open to data science roles</span>
+          </div>
 
-          <figure class="figure">
-            <img src="website-images/snowwatch-digest.png" alt="SnowWatch daily digest showing 43 signals collected over 14 days, active sources, and a scored displacement signal mapped to an outreach angle" loading="lazy">
-            <figcaption>SnowWatch daily digest: 43 signals over 14 days, active sources, and
-              a scored displacement signal mapped to an outreach angle.</figcaption>
-          </figure>
+        </div>
+      </div>
 
-          <ul class="pills">
-            <li>Python</li><li>SQLite</li><li>Typer</li><li>103 tests</li>
-          </ul>
-          <a class="repo" href="https://github.com/hasnainsizar/snowwatch" aria-label="SnowWatch repository on GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
-          </a>
-        </article>
 
-        <article class="entry">
-          <h3>Groundswell</h3>
-          <p>A deterministic detection system over seeded synthetic SaaS usage data.
-            Five configurable rule-based detectors cover consumption ramp, seat
-            expansion, feature adoption, workspace growth with a persistence gate, and
-            churn risk. A built-in evaluation harness scores precision and recall
-            against hidden account archetypes, including nine boundary-case confuser
-            accounts, and a multi-seed benchmark command runs threshold sweeps.
-            Reproducible in a clean-room clone.</p>
+      <!-- Right -->
+      <div class="about-right reveal reveal-right">
 
-          <figure class="figure">
-            <img src="website-images/groundswell-brief.png" alt="Groundswell expansion brief for a sample account showing a composite expansion score of 37 and a consumption ramp signal with compute up 24 percent over 28 days" loading="lazy">
-            <figcaption>Groundswell expansion brief: a composite expansion score of 37 and a
-              consumption ramp signal with compute up 24 percent over 28 days.</figcaption>
-          </figure>
+        <span class="section-label">About me</span>
 
-          <ul class="pills">
-            <li>Python</li><li>SQLite</li><li>Typer</li><li>Jinja2</li><li>116 tests</li>
-          </ul>
-          <a class="repo" href="https://github.com/hasnainsizar/groundswell" aria-label="Groundswell repository on GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
-          </a>
-        </article>
+        <h2 class="section-title" style="margin:16px 0 24px">
+          I'm <span class="accent">Hasnain Sizar</span>
+        </h2>
 
-        <article class="entry">
-          <h3>Income classification</h3>
-          <p>Compared logistic regression, decision trees, SVMs, and a PyTorch neural
-            network on the UCI Adult dataset. Reached 91% validation accuracy through
-            structured hyperparameter tuning, with cross-validation and model selection
-            managing bias-variance tradeoffs for consistent holdout performance.</p>
+        <div class="about-body">
 
-          <ul class="pills">
-            <li>Python</li><li>PyTorch</li><li>Scikit-learn</li>
-          </ul>
-          <a class="repo" href="https://github.com/hasnainsizar" aria-label="Income classification repository on GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
-          </a>
-        </article>
+          <p>
+            I graduated from UC Irvine with a B.S. in Data Science in June 2026. My projects run end to end:
+            ingesting public APIs and flat files into relational storage, engineering features and detection
+            rules, and validating the output against labeled ground truth instead of eyeballing it.
+          </p>
 
-        <article class="entry">
-          <h3>Face-controlled game</h3>
-          <p>A real-time computer vision system that converts facial movements into game
-            controls using MediaPipe facial-landmark tracking. Frame-processing
-            smoothing is tuned for stable, low-latency input.</p>
+          <div class="about-divider"></div>
 
-          <ul class="pills">
-            <li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>Pygame</li>
-          </ul>
-          <a class="repo" href="https://github.com/hasnainsizar" aria-label="Face-controlled game repository on GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .5C5.37.5 0 5.78 0 12.29c0 5.2 3.44 9.61 8.21 11.16.6.11.82-.26.82-.58 0-.29-.01-1.05-.02-2.06-3.34.72-4.04-1.6-4.04-1.6-.55-1.38-1.34-1.75-1.34-1.75-1.09-.74.08-.73.08-.73 1.21.09 1.84 1.23 1.84 1.23 1.07 1.82 2.81 1.3 3.5.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.87 0-1.3.47-2.36 1.24-3.19-.13-.3-.54-1.52.11-3.16 0 0 1.01-.32 3.3 1.22.96-.26 1.98-.39 3-.4 1.02.01 2.04.14 3 .4 2.29-1.54 3.3-1.22 3.3-1.22.65 1.64.24 2.86.12 3.16.77.83 1.23 1.89 1.23 3.19 0 4.56-2.81 5.57-5.49 5.86.43.36.81 1.09.81 2.2 0 1.59-.01 2.87-.01 3.26 0 .32.21.7.83.58C20.56 21.9 24 17.49 24 12.29 24 5.78 18.63.5 12 .5z"/></svg>
-          </a>
-        </article>
+          <p>
+            Python and SQL are the core of my work, with machine learning and statistics on top: supervised
+            models, probability modeling, A/B testing, and causal inference with propensity score matching
+            and difference-in-differences.
+          </p>
+
+          <p>
+            I care about code other people can run. Everything I ship has tests, documentation, and CI, and
+            states the tradeoff behind every threshold. Two of my projects are built for revenue teams,
+            surfacing expansion and competitive displacement signals and mapping each one to a follow-up
+            action.
+          </p>
+
+        </div>
+
+
+        <div class="stats-grid stagger">
+
+          <div class="stat-card card">
+            <div class="stat-icon">
+              <i class="fa-solid fa-diagram-project"></i>
+            </div>
+
+            <div>
+              <span class="stat-num">5</span>
+              <span class="stat-label">End-to-End Projects</span>
+            </div>
+          </div>
+
+
+          <div class="stat-card card">
+            <div class="stat-icon">
+              <i class="fa-solid fa-vial-circle-check"></i>
+            </div>
+
+            <div>
+              <span class="stat-num">266+</span>
+              <span class="stat-label">Tests on Green CI</span>
+            </div>
+          </div>
+
+
+          <div class="stat-card card">
+            <div class="stat-icon">
+              <i class="fa-solid fa-futbol"></i>
+            </div>
+
+            <div>
+              <span class="stat-num">68,404</span>
+              <span class="stat-label">Matches in Causal Panel</span>
+            </div>
+          </div>
+
+        </div>
 
       </div>
-    </section>
 
-    <section id="experience" class="section" aria-labelledby="experience-h">
-      <h2 id="experience-h">Experience</h2>
+    </div>
 
-      <div class="entries">
+  </section>
 
-        <article class="role">
-          <p class="role-period">Jun 2025 to present</p>
-          <div class="role-main">
-            <h3>Choice Hotels</h3>
-            <p class="role-title">Business and data analyst<span class="sep"></span>Los Angeles</p>
-            <p>Built a demand-forecasting model on two years of booking and ADR data that
-              cut forecast MAPE from 18% to 12% across 80 properties and feeds the weekly
-              revenue-management committee. Shipped four Power BI dashboards (occupancy,
-              ADR, RevPAR, channel mix) on a star-schema model that replaced a manual
-              Excel rollup. Designed an A/B test framework for three promotional
-              campaigns; the winning treatment lifted loyalty engagement 7% over control.
-              Segment-targeting work with marketing showed +15% conversion over the
-              broad-list baseline.</p>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section class="skills" id="skills">
+    <div class="skills-inner">
+
+      <div class="skills-header reveal">
+        <span class="section-label">What I Work With</span>
+        <h2 class="section-title" style="margin-top:16px">Skills &amp; <span class="accent">Tools</span></h2>
+        <p>The languages, methods, and tooling behind the projects below.</p>
+      </div>
+
+      <!-- Skill cards: eight cards, so the wrapper reveals as a whole instead of using .stagger -->
+      <div class="skill-cards reveal">
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <h3>Languages</h3>
+              <p>Daily drivers for analysis and pipelines</p>
+            </div>
           </div>
-        </article>
-
-        <article class="role">
-          <p class="role-period">Sep 2024 to Jun 2025</p>
-          <div class="role-main">
-            <h3>Prime Therapeutics</h3>
-            <p class="role-title">Junior data scientist<span class="sep"></span>Remote</p>
-            <p>Built an XGBoost claims-volume forecast that cut MAPE by 10% versus the
-              prior linear baseline, consumed by Operations and Finance for capacity
-              planning. Authored six Python and SQL ETL jobs ingesting claims, formulary,
-              and member data from five source systems onto a scheduled, monitored
-              pipeline. Feature engineering (25+ features) lifted model AUC from 0.78 to
-              0.84 on holdout.</p>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Python</span>
+            <span class="skill-chip">SQL</span>
+            <span class="skill-chip">R</span>
           </div>
-        </article>
+        </div>
 
-        <article class="role">
-          <p class="role-period">Jun 2023 to Aug 2023</p>
-          <div class="role-main">
-            <h3>Bank of America</h3>
-            <p class="role-title">Data science intern<span class="sep"></span>New York</p>
-            <p>Co-developed a real-time fraud-detection pipeline on 2M+ daily card
-              transactions, cutting the false-positive rate about 10%. Engineered
-              transaction-velocity and merchant-cluster features that raised recall 9% on
-              the weekly evaluation set. Refactored four SQL extraction queries for a 14%
-              average runtime cut.</p>
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-brands fa-python"></i></div>
+            <div>
+              <h3>Python Ecosystem</h3>
+              <p>Modeling and analysis libraries</p>
+            </div>
           </div>
-        </article>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Pandas</span>
+            <span class="skill-chip">NumPy</span>
+            <span class="skill-chip">Scikit-learn</span>
+            <span class="skill-chip">Statsmodels</span>
+            <span class="skill-chip">Matplotlib</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-database"></i></div>
+            <div>
+              <h3>Databases &amp; Data Engineering</h3>
+              <p>Ingestion, storage, and data quality</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">PostgreSQL</span>
+            <span class="skill-chip">SQLite</span>
+            <span class="skill-chip">Schema Design</span>
+            <span class="skill-chip">Window Functions</span>
+            <span class="skill-chip">CTEs</span>
+            <span class="skill-chip">ETL Pipelines</span>
+            <span class="skill-chip">REST API Ingestion</span>
+            <span class="skill-chip">Web Scraping</span>
+            <span class="skill-chip">Selenium</span>
+            <span class="skill-chip">Deduplication</span>
+            <span class="skill-chip">Data Quality Checks</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-brain"></i></div>
+            <div>
+              <h3>Machine Learning</h3>
+              <p>Supervised models, evaluated honestly</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Supervised Classification</span>
+            <span class="skill-chip">Regression</span>
+            <span class="skill-chip">Feature Engineering</span>
+            <span class="skill-chip">Model Selection</span>
+            <span class="skill-chip">Model Evaluation</span>
+            <span class="skill-chip">Precision</span>
+            <span class="skill-chip">Recall</span>
+            <span class="skill-chip">AUC</span>
+            <span class="skill-chip">Cross-Validation</span>
+            <span class="skill-chip">Probability Modeling</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <div>
+              <h3>Statistics &amp; Experimentation</h3>
+              <p>Testing, inference, and causal methods</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">A/B Testing</span>
+            <span class="skill-chip">Hypothesis Testing</span>
+            <span class="skill-chip">Regression</span>
+            <span class="skill-chip">Time Series</span>
+            <span class="skill-chip">Causal Inference</span>
+            <span class="skill-chip">Propensity Score Matching</span>
+            <span class="skill-chip">Difference-in-Differences</span>
+            <span class="skill-chip">Event Study</span>
+            <span class="skill-chip">Placebo Tests</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+            <div>
+              <h3>BI &amp; Visualization</h3>
+              <p>Dashboards and automated reporting</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Power BI</span>
+            <span class="skill-chip">DAX</span>
+            <span class="skill-chip">Power Query</span>
+            <span class="skill-chip">Tableau</span>
+            <span class="skill-chip">Excel</span>
+            <span class="skill-chip">PivotTables</span>
+            <span class="skill-chip">Automated HTML Reporting</span>
+            <span class="skill-chip">Jinja2</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-bullseye"></i></div>
+            <div>
+              <h3>GTM &amp; Revenue Systems</h3>
+              <p>Signals and workflows for revenue teams</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Clay</span>
+            <span class="skill-chip">n8n</span>
+            <span class="skill-chip">Enrichment</span>
+            <span class="skill-chip">Data Hygiene</span>
+            <span class="skill-chip">Lead Scoring</span>
+            <span class="skill-chip">Routing Logic</span>
+            <span class="skill-chip">Product Usage Signals</span>
+            <span class="skill-chip">Expansion Signal Detection</span>
+            <span class="skill-chip">Competitive Displacement Signals</span>
+            <span class="skill-chip">Outbound Personalization</span>
+            <span class="skill-chip">REST API Automation</span>
+          </div>
+        </div>
+
+        <div class="skill-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <div>
+              <h3>Tools &amp; Practices</h3>
+              <p>How the code gets shipped</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="skill-chips">
+            <span class="skill-chip">Git</span>
+            <span class="skill-chip">GitHub</span>
+            <span class="skill-chip">GitHub Actions</span>
+            <span class="skill-chip">CI</span>
+            <span class="skill-chip">pytest</span>
+            <span class="skill-chip">ruff</span>
+            <span class="skill-chip">mypy</span>
+            <span class="skill-chip">Jupyter</span>
+            <span class="skill-chip">Typer</span>
+            <span class="skill-chip">Unix Command Line</span>
+            <span class="skill-chip">Agile/Scrum</span>
+          </div>
+        </div>
 
       </div>
-    </section>
 
-    <section id="skills" class="section" aria-labelledby="skills-h">
-      <h2 id="skills-h">Skills</h2>
-      <p>SQL (PostgreSQL, MySQL, T-SQL, window functions, CTEs, query optimization),
-        Python (Pandas, NumPy, Statsmodels, Scikit-learn), and R. Power BI (DAX, Power
-        Query, RLS) and Tableau. A/B testing and causal inference, time series.
-        Snowflake, BigQuery, Databricks, dbt, AWS S3, Git.</p>
-    </section>
+    </div>
+  </section>
 
-    <section id="education" class="section" aria-labelledby="education-h">
-      <h2 id="education-h">Education and certifications</h2>
-      <ul class="credentials">
-        <li>BS in Data Science, University of California, Irvine</li>
-        <li>Microsoft PL-300 <span class="note">(in progress)</span></li>
-        <li>DataCamp Data Scientist with Python <span class="note">(2023)</span></li>
-      </ul>
-    </section>
 
-  </main>
+  <!-- ══════════════ PROJECTS ══════════════ -->
+  <section class="projects" id="projects">
+    <div class="projects-inner">
 
-</div>
+      <div class="projects-header reveal">
+        <span class="section-label">What I've Built</span>
+        <h2 class="section-title" style="margin-top:16px">Selected <span class="accent">Projects</span></h2>
+        <p>Five end-to-end systems. Each card shows real output, and each repo ships with tests and documented
+          tradeoffs.</p>
+        <div class="proj-divider"></div>
+      </div>
 
-<script src="script.js"></script>
+      <div class="project-grid stagger">
+
+        <!-- Groundswell -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/groundswell-card.png"
+              alt="Groundswell expansion brief for a sample account showing a composite expansion score of 37 and a consumption ramp signal"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">Analytics</span>
+            <div class="project-overlay">
+              <a class="overlay-btn" href="https://github.com/hasnainsizar/groundswell" target="_blank" rel="noopener"
+                aria-label="Groundswell on GitHub" title="View on GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Groundswell</h3>
+            <p>Account usage analytics and alerting over daily telemetry (compute, seats, workspaces, feature
+              breadth) for a 60-account portfolio. Five rule-based detectors using window medians and
+              weekday-matched baselines separate durable change from noise, feeding composite scoring and
+              automated HTML briefs. Validated at 0.89 precision and 0.94 recall over 10 generated datasets and
+              600 accounts. 116 tests, green CI.</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">SQLite</span>
+              <span class="project-chip">Typer</span>
+              <span class="project-chip">Jinja2</span>
+              <span class="project-chip">GitHub Actions</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Snowwatch -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/snowwatch-card.png"
+              alt="Snowwatch displacement digest showing 43 signals collected over 14 days and a scored displacement signal"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">ETL + Scoring</span>
+            <div class="project-overlay">
+              <a class="overlay-btn" href="https://github.com/hasnainsizar/snowwatch" target="_blank" rel="noopener"
+                aria-label="Snowwatch on GitHub" title="View on GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Snowwatch</h3>
+            <p>Competitive-intelligence signal pipeline that ingests posts and job listings from three public
+              APIs, deduplicates into SQLite, and applies direction-aware rules to surface platform-switching
+              signals mapped to follow-up actions. False positives cut with a skills-list dampener, staffing-firm
+              flags, score floors, and suppression notes. 150 tests, green CI.</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">SQLite</span>
+              <span class="project-chip">Typer</span>
+              <span class="project-chip">Hacker News API</span>
+              <span class="project-chip">Stack Exchange API</span>
+              <span class="project-chip">Adzuna API</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rxdelta -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/rxdelta-card.png"
+              alt="Rxdelta report header showing coverage changes between two monthly CMS Part D snapshots across 5,517 plans"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">CLI + Reporting</span>
+            <div class="project-overlay">
+              <a class="overlay-btn" href="https://github.com/hasnainsizar/rxdelta" target="_blank" rel="noopener"
+                aria-label="Rxdelta on GitHub" title="View on GitHub"><i class="fa-brands fa-github"></i></a>
+              <a class="overlay-btn" href="website-images/example-report-cms.html" target="_blank" rel="noopener"
+                aria-label="View Rxdelta report" title="View Report"><i class="fa-solid fa-file-lines"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Rxdelta</h3>
+            <p>Medicare Part D formulary change monitor. Loads two monthly CMS releases, roughly 1.1M formulary
+              rows per month across 5,518 plans, into partitioned SQLite with a full audit trail, then classifies
+              tier moves, prior authorization, step therapy, quantity limits, additions, and drops and ranks them
+              by estimated member cost impact. Ships documented cost-impact ranges, mypy strict, ruff, a pytest
+              coverage gate, and a self-contained HTML report.</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">SQLite</span>
+              <span class="project-chip">Typer</span>
+              <span class="project-chip">pytest</span>
+              <span class="project-chip">GitHub Actions</span>
+              <span class="project-chip">CMS public-use files</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Causal study -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/causal-card.png"
+              alt="Scatter plot of expected goal difference against final league position for Serie A 2019/20 with a Spearman correlation of 0.987"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">Causal Inference</span>
+            <div class="project-overlay">
+              <a class="overlay-btn"
+                href="https://github.com/hasnainsizar/Causal-Study-of-Mid-Season-Managerial-Changes-in-Soccer"
+                target="_blank" rel="noopener" aria-label="Causal study on GitHub" title="View on GitHub"><i
+                  class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Causal Impact of Mid-Season Managerial Changes</h3>
+            <p>Propensity Score Matching combined with Difference-in-Differences to estimate the causal effect of
+              mid-season manager firings across 68,404 matches, the top 20 European leagues, and six seasons
+              (2019/20 to 2024/25). Estimated +0.292 xGD per match over 12 matchweeks, 95% CI [0.192, 0.392],
+              p &lt; 0.001. Pipeline built on API-Football and Transfermarkt via Selenium into a 6-table SQLite
+              database with 2,053 firings, validated with covariate balance, event-study pre-trends, and placebo
+              tests.</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">Scikit-learn</span>
+              <span class="project-chip">Statsmodels</span>
+              <span class="project-chip">Pandas</span>
+              <span class="project-chip">SQLite</span>
+              <span class="project-chip">Selenium</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- The Oracle -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/oracle-card.jpg"
+              alt="The Oracle prediction card for Norway against England picking England at 64 percent with narration"
+              width="1200" height="750" loading="lazy" />
+            <span class="project-tag">Prediction</span>
+            <div class="project-overlay">
+              <a class="overlay-btn" href="https://github.com/hasnainsizar/world-cup-pred" target="_blank"
+                rel="noopener" aria-label="The Oracle on GitHub" title="View on GitHub"><i
+                  class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>The Oracle</h3>
+            <p>World Cup 2026 prediction bot. A transparent Elo-style rating model computes win probabilities and
+              passes only the computed numbers to an LLM for commentary, so the narration cannot invent scores or
+              statistics. Renders shareable 1200x720 PNG cards with team flags, pick, probability split, and
+              narration, plus offline fallbacks, cached assets, and a terminal card for local runs.</p>
+            <div class="project-chips">
+              <span class="project-chip">Python</span>
+              <span class="project-chip">Anthropic API</span>
+              <span class="project-chip">Pillow</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+  <section class="experience" id="experience">
+    <div class="experience-inner">
+
+      <div class="experience-header reveal">
+        <span class="section-label">Where I've Worked</span>
+        <h2 class="section-title" style="margin-top:16px">Work <span class="accent">Experience</span></h2>
+        <p>Six years of hospitality operations at a Choice Hotels franchise, from the front desk to supervising it.
+        </p>
+      </div>
+
+      <div class="timeline stagger">
+
+        <div class="timeline-item card">
+          <div class="timeline-top">
+            <h3>Front Desk Supervisor</h3>
+            <span class="timeline-period">Sep 2024 to Present</span>
+          </div>
+          <p class="timeline-org">Rodeway Inn (Choice Hotels franchise), Artesia, CA</p>
+          <ul class="timeline-list">
+            <li>Supervise front desk operations across daily shifts, including agent scheduling, shift handoffs,
+              and cash and credit reconciliation.</li>
+            <li>Train and onboard front desk agents on the property management system, reservation and group
+              booking procedures, and brand service standards.</li>
+            <li>Serve as escalation point for billing disputes and service recovery.</li>
+            <li>Track occupancy, rate, and guest satisfaction results and use trends to adjust staffing coverage
+              and upsell targets.</li>
+          </ul>
+        </div>
+
+        <div class="timeline-item card">
+          <div class="timeline-top">
+            <h3>Front Desk Associate</h3>
+            <span class="timeline-period">Jun 2020 to Sep 2024</span>
+          </div>
+          <p class="timeline-org">Rodeway Inn (Choice Hotels franchise), Artesia, CA</p>
+          <ul class="timeline-list">
+            <li>Managed guest check-in and check-out, reservations, room assignments, and payment processing.</li>
+            <li>Resolved billing corrections, room changes, and service complaints, coordinating with housekeeping
+              and maintenance.</li>
+            <li>Promoted loyalty enrollment and paid room upgrades while meeting property targets.</li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════ EDUCATION ══════════════ -->
+  <section class="education" id="education">
+    <div class="education-inner">
+
+      <div class="education-header reveal">
+        <span class="section-label">Background</span>
+        <h2 class="section-title" style="margin-top:16px">Education &amp; <span class="accent">Certifications</span>
+        </h2>
+        <p>The degree behind the projects, plus the certifications that back the BI work.</p>
+      </div>
+
+      <div class="education-grid stagger">
+
+        <div class="edu-card card">
+          <div class="skill-card-header">
+            <div class="skill-card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+              <h3>Bachelor of Science in Data Science</h3>
+              <p>University of California, Irvine · June 2026</p>
+            </div>
+          </div>
+          <div class="skill-card-divider"></div>
+          <div class="edu-label">Relevant coursework</div>
+          <div class="skill-chips">
+            <span class="skill-chip">Machine Learning</span>
+            <span class="skill-chip">Statistical Analysis</span>
+            <span class="skill-chip">Data Structures and Algorithms</span>
+            <span class="skill-chip">Database Systems</span>
+            <span class="skill-chip">Data Mining</span>
+            <span class="skill-chip">Linear Algebra</span>
+            <span class="skill-chip">Probability and Statistics</span>
+          </div>
+        </div>
+
+        <div class="cert-list">
+          <div class="cert-card card">
+            <div class="cert-main">
+              <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div>
+                <h4>Microsoft Certified: Power BI Data Analyst Associate (PL-300)</h4>
+                <p>Microsoft</p>
+              </div>
+            </div>
+            <span class="project-chip">In Progress</span>
+          </div>
+
+          <div class="cert-card card">
+            <div class="cert-main">
+              <div class="stat-icon"><i class="fa-solid fa-certificate"></i></div>
+              <div>
+                <h4>Data Scientist with Python</h4>
+                <p>DataCamp</p>
+              </div>
+            </div>
+            <span class="project-chip">2023</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+
+      <div class="contact-header reveal">
+        <span class="section-label">Get In Touch</span>
+        <h2 class="section-title" style="margin-top:16px">Let's <span class="accent">Connect</span></h2>
+        <p>Open to data scientist, analyst, and data engineering roles. Email is the fastest way to reach me.</p>
+      </div>
+
+      <!-- form-hidden is removed by script.js once EmailJS is configured -->
+      <div class="contact-grid form-hidden">
+
+        <!-- Left -->
+        <div class="contact-left reveal reveal-left">
+
+          <div class="contact-cards stagger">
+            <div class="contact-card card">
+              <div class="contact-card-left">
+                <div class="contact-card-icon"><i class="fa-regular fa-envelope"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <p>hasnainsizar@outlook.com</p>
+                </div>
+              </div>
+              <a href="mailto:hasnainsizar@outlook.com" aria-label="Email Hasnain Sizar">
+                <i class="fa-solid fa-arrow-up-right-from-square copyMail"></i>
+              </a>
+            </div>
+            <div class="contact-card card">
+              <div class="contact-card-left">
+                <div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div>
+                <div>
+                  <h4>Phone</h4>
+                  <p>562-386-4852</p>
+                </div>
+              </div>
+              <a href="tel:+15623864852" aria-label="Call Hasnain Sizar">
+                <i class="fa-solid fa-arrow-up-right-from-square copyNumber"></i>
+              </a>
+            </div>
+            <div class="contact-card card">
+              <div class="contact-card-left">
+                <div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div>
+                  <h4>Location</h4>
+                  <p>Chino, CA</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <span>Find me online</span>
+            <a href="https://github.com/hasnainsizar" target="_blank" rel="noopener" class="social-link"
+              aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/hsizar" target="_blank" rel="noopener" class="social-link"
+              aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Right form: stays hidden until the EmailJS constants in script.js are filled in -->
+        <form id="contact-form" hidden>
+          <div class="contact-form form card reveal reveal-right">
+            <div class="form-top">
+              <div>
+                <h4>Send a message</h4>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="from_name">Your Name</label>
+                <input type="text" id="from_name" name="from_name" placeholder="Your Name" required />
+              </div>
+              <div class="form-group">
+                <label for="from_email">Your Email</label>
+                <input type="email" id="from_email" name="from_email" placeholder="Your Email" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="from_Subject">Subject</label>
+              <input type="text" id="from_Subject" name="from_Subject" placeholder="Subject" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+            </div>
+            <div class="form-submit">
+              <button class="btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+            </div>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <p>© 2026 <span>Hasnain Sizar.</span> All rights reserved.</p>
+    <i class="fa-solid fa-heart footer-heart"></i>
+    <p>Designed and built by <span>Hasnain Sizar.</span></p>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" title="Back to top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <div class="success-popup">
+    <div class="popup-icon">
+      <i class="fa-solid fa-check"></i>
+    </div>
+    <div class="popup-text">
+      <h4>Message Sent!</h4>
+      <p>Thanks for reaching out.</p>
+    </div>
+  </div>
+
+  <!-- Copy to clipboard -->
+  <div class="copied" id="copiedPopup">
+    <i class="fa-solid fa-check"></i>
+    <span>Copied to clipboard</span>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
 </body>
+
 </html>
