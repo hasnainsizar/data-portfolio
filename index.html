@@ -185,7 +185,7 @@
             </div>
 
             <div>
-              <span class="stat-num">5+</span>
+              <span class="stat-num">6+</span>
               <span class="stat-label">End-to-End Projects</span>
             </div>
           </div>
@@ -421,12 +421,40 @@
       <div class="projects-header reveal">
         <span class="section-label">What I've Built</span>
         <h2 class="section-title" style="margin-top:16px">Selected <span class="accent">Projects</span></h2>
-        <p>5+ end-to-end systems. Each card shows real output, and each repo ships with tests and documented
+        <p>6+ end-to-end systems. Each card shows real output, and each repo ships with tests and documented
           tradeoffs.</p>
         <div class="proj-divider"></div>
       </div>
 
       <div class="project-grid stagger">
+
+        <!-- Hotel Revenue Analytics -->
+        <div class="project-card card">
+          <div class="project-img">
+            <img src="website-images/hotel-revenue-analytics.png"
+              alt="Hotel Revenue Analytics dashboard, Overview page"
+              width="1272" height="815" loading="lazy" />
+            <span class="project-tag">Dashboard</span>
+            <div class="project-overlay">
+              <a class="overlay-btn"
+                href="https://public.tableau.com/app/profile/hasnain.sizar/viz/HotelRevenueAnalytics_17955572469610/Overview"
+                target="_blank" rel="noopener" aria-label="View live dashboard" title="View live dashboard"><i
+                  class="fa-solid fa-chart-column"></i></a>
+            </div>
+          </div>
+          <div class="project-info">
+            <h3>Hotel Revenue Analytics Dashboard</h3>
+            <p>Three-page Tableau dashboard built on 119K bookings from two hotels. Splits a 28% RevPAR gain into
+              occupancy and rate effects, compares what each booking channel pays after commission (with a what-if
+              for moving OTA guests to direct), and shows booking pace and which bookings cancel.</p>
+            <div class="project-chips">
+              <span class="project-chip">Tableau</span>
+              <span class="project-chip">Python</span>
+              <span class="project-chip">pandas</span>
+              <span class="project-chip">Revenue management</span>
+            </div>
+          </div>
+        </div>
 
         <!-- Groundswell -->
         <div class="project-card card">
@@ -578,6 +606,15 @@
           </div>
         </div>
 
+      </div>
+
+      <!-- Live Tableau embed (API loaded lazily by script.js) -->
+      <div class="dashboard-embed reveal" id="dashboardEmbed">
+        <h3>Hotel Revenue Analytics, live</h3>
+        <div class="dashboard-embed-scroll">
+          <tableau-viz src="https://public.tableau.com/views/HotelRevenueAnalytics_17955572469610/Overview"
+            width="1280" height="860" hide-tabs toolbar="bottom"></tableau-viz>
+        </div>
       </div>
     </div>
   </section>

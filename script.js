@@ -109,6 +109,21 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal, .stagger').forEach(el => revealObserver.observe(el));
 
+/* ── Tableau embed: load the API once, on first view. A display:none block (phones) never intersects. ── */
+const dashboardEmbed = document.getElementById('dashboardEmbed');
+
+if (dashboardEmbed) {
+  const embedObserver = new IntersectionObserver((entries) => {
+    if (!entries.some(e => e.isIntersecting)) return;
+    embedObserver.disconnect();
+    const script = document.createElement('script');
+    script.type = 'module';
+    script.src = 'https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js';
+    document.head.appendChild(script);
+  }, { rootMargin: '200px' });
+  embedObserver.observe(dashboardEmbed);
+}
+
 /* ── Smooth anchor scroll ── */
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
